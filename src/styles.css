@@ -1,0 +1,198 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Capital Group Sans", "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Capital Group Sans", "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-navy: var(--navy);
+  --color-navy-foreground: var(--navy-foreground);
+  --color-sky: var(--sky);
+  --color-gold: var(--gold);
+  --color-panel: var(--panel);
+  --color-panel-strong: var(--panel-strong);
+  --color-panel-grey: var(--panel-grey);
+  --color-panel-grey-soft: var(--panel-grey-soft);
+  --color-panel-grey-strong: var(--panel-grey-strong);
+  --color-success: var(--success);
+  --color-success-strong: var(--success-strong);
+  --color-warn: var(--warn);
+  --color-teal: var(--success);
+  --color-lane-core: var(--lane-core);
+  --color-lane-shared: var(--lane-shared);
+  --color-lane-partner: var(--lane-partner);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.75rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.218 0.064 258.9);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.218 0.064 258.9);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.218 0.064 258.9);
+  --primary: oklch(0.276 0.076 249.1);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.912 0.032 225);
+  --secondary-foreground: oklch(0.276 0.076 249.1);
+  --muted: oklch(0.934 0.021 232);
+  --muted-foreground: oklch(0.45 0.04 245);
+  --accent: oklch(0.872 0.05 220);
+  --accent-foreground: oklch(0.276 0.076 249.1);
+  --destructive: oklch(0.55 0.19 28);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.804 0.018 232);
+  --input: oklch(0.782 0.016 238);
+  --ring: oklch(0.473 0.126 247.5);
+  --navy: oklch(0.218 0.064 258.9);
+  --navy-foreground: oklch(1 0 0);
+  --sky: oklch(0.473 0.126 247.5);
+  --gold: oklch(0.810 0.086 212.8);
+  --panel: oklch(0.888 0.052 218);
+  --panel-strong: oklch(0.836 0.072 216);
+  --panel-grey: oklch(0.925 0.002 250);
+  --panel-grey-soft: oklch(0.962 0.002 250);
+  --panel-grey-strong: oklch(0.885 0.004 250);
+  --success: oklch(0.539 0.096 183.5);
+  --success-strong: oklch(0.42 0.09 183.5);
+  --warn: oklch(0.810 0.086 212.8);
+  --lane-core: oklch(0.38 0.135 27);
+  --lane-shared: oklch(0.539 0.096 183.5);
+  --lane-partner: oklch(0.727 0.034 208.8);
+  --gradient-hero: radial-gradient(1100px 500px at 85% -10%, oklch(0.473 0.126 247.5 / 0.55), transparent 60%), linear-gradient(160deg, oklch(0.218 0.064 258.9), oklch(0.276 0.076 249.1));
+  --shadow-card: 0 1px 2px oklch(0.25 0.05 255 / 0.06), 0 8px 24px -12px oklch(0.25 0.05 255 / 0.18);
+  --shadow-lift: 0 18px 40px -18px oklch(0.25 0.08 255 / 0.4);
+  --chart-1: oklch(0.276 0.076 249.1);
+  --chart-2: oklch(0.539 0.096 183.5);
+  --chart-3: oklch(0.473 0.126 247.5);
+  --chart-4: oklch(0.55 0.19 28);
+  --chart-5: oklch(0.727 0.034 208.8);
+  --sidebar: oklch(0.98 0.005 85);
+  --sidebar-foreground: oklch(0.22 0.04 255);
+  --sidebar-primary: oklch(0.32 0.09 255);
+  --sidebar-primary-foreground: oklch(0.98 0.005 85);
+  --sidebar-accent: oklch(0.95 0.012 240);
+  --sidebar-accent-foreground: oklch(0.28 0.07 255);
+  --sidebar-border: oklch(0.9 0.012 250);
+  --sidebar-ring: oklch(0.55 0.12 240);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.01em; }
+}
+
+@utility bg-hero { background: var(--gradient-hero); }
+@utility journey-chevron {
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 0 100%, 14px 50%);
+}
+@utility shadow-card { box-shadow: var(--shadow-card); }
+@utility shadow-lift { box-shadow: var(--shadow-lift); }
+@utility eyebrow {
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+}
+
+@keyframes stage-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@utility animate-stage-in { animation: stage-in 0.45s ease-out both; }
+@keyframes pulse-ring { 0%,100% { box-shadow: 0 0 0 0 oklch(0.55 0.19 28 / 0.45); } 50% { box-shadow: 0 0 0 6px oklch(0.55 0.19 28 / 0); } }
+@utility animate-pulse-ring { animation: pulse-ring 1.8s ease-in-out infinite; }
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: white; }
+}
+
+@keyframes card-rise { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+.card-rise { animation: card-rise 700ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+@keyframes perspective-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+@keyframes perspective-flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -120; } }
+.perspective-pulse { animation: perspective-pulse 3.2s ease-in-out infinite; }
+.perspective-flow { stroke-dasharray: 12 48; animation: perspective-flow 3s linear infinite; }
+@media (prefers-reduced-motion: reduce) { .perspective-pulse, .perspective-flow { animation: none; } .perspective-flow { display: none; } }
+@media (prefers-reduced-motion: reduce) { .card-rise { animation: none; } }
+
+@utility hero-grid {
+  background-image: linear-gradient(color-mix(in oklab, var(--gold) 9%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in oklab, var(--gold) 9%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at 50% 55%, black 20%, transparent 75%);
+}
+@utility hero-glow {
+  background: radial-gradient(closest-side, color-mix(in oklab, var(--gold) 22%, transparent), transparent);
+  filter: blur(20px);
+}
+@utility hero-floor {
+  background-image: linear-gradient(color-mix(in oklab, var(--gold) 9%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in oklab, var(--gold) 9%, transparent) 1px, transparent 1px);
+  background-size: 64px 64px;
+  transform: perspective(600px) rotateX(62deg);
+  transform-origin: 50% 0%;
+  mask-image: linear-gradient(to bottom, transparent, black 30%, black 60%, transparent);
+}
+@utility hero-beam {
+  background: radial-gradient(ellipse 50% 70% at 50% 0%, color-mix(in oklab, var(--sky) 45%, transparent), transparent 70%);
+  filter: blur(10px);
+}
+
+/* Journey flow canvas (AJO-style builder) */
+@utility canvas-dots {
+  background-color: var(--panel-grey-soft);
+  background-image: radial-gradient(color-mix(in oklab, var(--sky) 26%, transparent) 1px, transparent 1.3px);
+  background-size: 18px 18px;
+}
+@keyframes node-halo { 0%,100% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--sky) 38%, transparent), var(--shadow-lift); } 50% { box-shadow: 0 0 0 9px color-mix(in oklab, var(--sky) 0%, transparent), var(--shadow-lift); } }
+.node-halo { animation: node-halo 2.2s ease-in-out infinite; }
+@keyframes flow-dash { to { stroke-dashoffset: -20; } }
+.flow-dash { stroke-dasharray: 6 4; animation: flow-dash 0.8s linear infinite; }
+@keyframes flow-draw { from { stroke-dashoffset: 600; } to { stroke-dashoffset: 0; } }
+.flow-draw { stroke-dasharray: 600; stroke-dashoffset: 600; animation: flow-draw 0.9s ease-out forwards; }
+@media (prefers-reduced-motion: reduce) { .node-halo, .flow-dash { animation: none; } .flow-draw { animation: none; stroke-dashoffset: 0; } }
+
+/* Homepage perspective panels: shown from the dropdown's selected option, so they appear even before scripts finish loading. */
+.perspective-panel { display: none; }
+#choose:has(#perspective-select option[value="audience"]:checked) .perspective-panel[data-p="audience"],
+#choose:has(#perspective-select option[value="workflow"]:checked) .perspective-panel[data-p="workflow"],
+#choose:has(#perspective-select option[value="pod"]:checked) .perspective-panel[data-p="pod"] { display: block; }

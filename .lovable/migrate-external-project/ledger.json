@@ -1,0 +1,7 @@
+[
+{"capability":"code, routes, design","source":"archive","outcome":"migrate","status":"verified","next_action":"none"},
+{"capability":"schema (feedback, workshop sessions)","source":"drizzle migrations","outcome":"migrate","status":"verified","next_action":"none; legacy unused workshop_rooms skipped"},
+{"capability":"records","source":"old Lovable Cloud database","outcome":"migrate","status":"pending","next_action":"user exports CSV of workshop_feedback, map_sessions, map_session_entries or skips"},
+{"capability":"auth identities","source":"none (anonymous app)","outcome":"not applicable","status":"verified","next_action":"none"},
+{"capability":"images","source":"asset pointers to old project","outcome":"logo uses bundled SVG; unused team photo dropped","status":"verified","next_action":"none"}
+]
